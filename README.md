@@ -1,6 +1,6 @@
 # Awesome-Customer-Engagement
 
-# Top Customer Engagement Tools Ecosystem
+## Top Customer Engagement Tools Ecosystem
 **Curated List of SaaS Products & Open-Source GitHub Projects**
 *Focused on Omnichannel Messaging, Journey Orchestration, Push & In-App Notifications, Behavioral Triggers & Lifecycle Marketing*
 **Last updated: August 2026**
